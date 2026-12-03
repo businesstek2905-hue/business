@@ -1,0 +1,206 @@
+[
+  {
+    "id": "B2-57",
+    "midis": [
+      57,
+      59
+    ],
+    "names": [
+      "La3",
+      "Si3"
+    ],
+    "original": "3. oktav la-si.mp3"
+  },
+  {
+    "id": "B2-58",
+    "midis": [
+      58,
+      60
+    ],
+    "names": [
+      "Si♭3",
+      "Do4"
+    ],
+    "original": "3. oktav sib-do.mp3"
+  },
+  {
+    "id": "B2-59",
+    "midis": [
+      59,
+      61
+    ],
+    "names": [
+      "Si3",
+      "Do♯4"
+    ],
+    "original": "3. oktav si-do#.mp3"
+  },
+  {
+    "id": "B2-60",
+    "midis": [
+      60,
+      62
+    ],
+    "names": [
+      "Do4",
+      "Re4"
+    ],
+    "original": "4. oktav do-re.mp3"
+  },
+  {
+    "id": "B2-61",
+    "midis": [
+      61,
+      63
+    ],
+    "names": [
+      "Do♯4",
+      "Re♯4"
+    ],
+    "original": "4. oktav do#-re#.mp3"
+  },
+  {
+    "id": "B2-62",
+    "midis": [
+      62,
+      64
+    ],
+    "names": [
+      "Re4",
+      "Mi4"
+    ],
+    "original": "4. oktav re-mi.mp3"
+  },
+  {
+    "id": "B2-63",
+    "midis": [
+      63,
+      65
+    ],
+    "names": [
+      "Mi♭4",
+      "Fa4"
+    ],
+    "original": "4. oktav mib-fa.mp3"
+  },
+  {
+    "id": "B2-64",
+    "midis": [
+      64,
+      66
+    ],
+    "names": [
+      "Mi4",
+      "Fa♯4"
+    ],
+    "original": "4. oktav mi-fa#.mp3"
+  },
+  {
+    "id": "B2-65",
+    "midis": [
+      65,
+      67
+    ],
+    "names": [
+      "Fa4",
+      "Sol4"
+    ],
+    "original": "4. oktav fa-sol.mp3"
+  },
+  {
+    "id": "B2-66",
+    "midis": [
+      66,
+      68
+    ],
+    "names": [
+      "Fa♯4",
+      "Sol♯4"
+    ],
+    "original": "4. oktav fa#-sol#.mp3"
+  },
+  {
+    "id": "B2-67",
+    "midis": [
+      67,
+      69
+    ],
+    "names": [
+      "Sol4",
+      "La4"
+    ],
+    "original": "4. oktav sol-la.mp3"
+  },
+  {
+    "id": "B2-68",
+    "midis": [
+      68,
+      70
+    ],
+    "names": [
+      "Sol♯4",
+      "La♯4"
+    ],
+    "original": "4. oktav sol#-la#.mp3"
+  },
+  {
+    "id": "B2-69",
+    "midis": [
+      69,
+      71
+    ],
+    "names": [
+      "La4",
+      "Si4"
+    ],
+    "original": "4. oktav la-si.mp3"
+  },
+  {
+    "id": "B2-70",
+    "midis": [
+      70,
+      72
+    ],
+    "names": [
+      "Si♭4",
+      "Do5"
+    ],
+    "original": "4. oktav sib-5. oktav do.mp3"
+  },
+  {
+    "id": "B2-72",
+    "midis": [
+      72,
+      74
+    ],
+    "names": [
+      "Do5",
+      "Re5"
+    ],
+    "original": "5. oktav do-re.mp3"
+  },
+  {
+    "id": "B2-73",
+    "midis": [
+      73,
+      75
+    ],
+    "names": [
+      "Do♯5",
+      "Re♯5"
+    ],
+    "original": "5. oktav do#-re#.mp3"
+  },
+  {
+    "id": "B2-74",
+    "midis": [
+      74,
+      76
+    ],
+    "names": [
+      "Re5",
+      "Mi5"
+    ],
+    "original": "5. oktav re-mi.mp3"
+  }
+]

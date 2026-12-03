@@ -1,0 +1,184 @@
+[
+  {
+    "id": "triton-57",
+    "midis": [
+      57,
+      63
+    ],
+    "names": [
+      "La3",
+      "Re♯4"
+    ],
+    "original": "3. oktav la- 4. oktav re#.mp3",
+    "enabled": true
+  },
+  {
+    "id": "triton-58",
+    "midis": [
+      58,
+      64
+    ],
+    "names": [
+      "La♯3",
+      "Mi4"
+    ],
+    "original": "3. oktav la#- 4. oktav mi.mp3",
+    "enabled": true
+  },
+  {
+    "id": "triton-59",
+    "midis": [
+      59,
+      65
+    ],
+    "names": [
+      "Si3",
+      "Fa4"
+    ],
+    "original": "3. oktav si- 4. oktav fa.mp3",
+    "enabled": true
+  },
+  {
+    "id": "triton-60",
+    "midis": [
+      60,
+      66
+    ],
+    "names": [
+      "Do4",
+      "Fa♯4"
+    ],
+    "original": "4. oktav do-fa#.mp3",
+    "enabled": true
+  },
+  {
+    "id": "triton-61",
+    "midis": [
+      61,
+      67
+    ],
+    "names": [
+      "Do♯4",
+      "Sol4"
+    ],
+    "original": "4. oktav do#-sol.mp3",
+    "enabled": true
+  },
+  {
+    "id": "triton-62",
+    "midis": [
+      62,
+      68
+    ],
+    "names": [
+      "Re4",
+      "Sol♯4"
+    ],
+    "original": "4. oktav re-sol#.mp3",
+    "enabled": true
+  },
+  {
+    "id": "triton-63",
+    "midis": [
+      63,
+      69
+    ],
+    "names": [
+      "Re♯4",
+      "La4"
+    ],
+    "original": "4. oktav re#-la.mp3",
+    "enabled": true
+  },
+  {
+    "id": "triton-64",
+    "midis": [
+      64,
+      70
+    ],
+    "names": [
+      "Mi4",
+      "La♯4"
+    ],
+    "original": "4. oktav mi-la#.mp3",
+    "enabled": true
+  },
+  {
+    "id": "triton-65",
+    "midis": [
+      65,
+      71
+    ],
+    "names": [
+      "Fa4",
+      "Si4"
+    ],
+    "original": "4. oktav fa-si.mp3",
+    "enabled": true
+  },
+  {
+    "id": "triton-66",
+    "midis": [
+      66,
+      72
+    ],
+    "names": [
+      "Fa♯4",
+      "Do5"
+    ],
+    "original": "4. oktav fa#-5. oktav do.mp3",
+    "enabled": true
+  },
+  {
+    "id": "triton-67",
+    "midis": [
+      67,
+      73
+    ],
+    "names": [
+      "Sol4",
+      "Do♯5"
+    ],
+    "original": "4. oktav sol-5. oktav do#.mp3",
+    "enabled": true
+  },
+  {
+    "id": "triton-68",
+    "midis": [
+      68,
+      74
+    ],
+    "names": [
+      "Sol♯4",
+      "Re5"
+    ],
+    "original": "4. oktav sol#-5. oktav re.mp3",
+    "enabled": true
+  },
+  {
+    "id": "triton-69",
+    "midis": [
+      69,
+      75
+    ],
+    "names": [
+      "La4",
+      "Re♯5"
+    ],
+    "original": "4. oktav la-5. oktav re#.mp3",
+    "enabled": true
+  },
+  {
+    "id": "triton-70",
+    "midis": [
+      70,
+      76
+    ],
+    "names": [
+      "La♯4",
+      "Mi5"
+    ],
+    "original": "4. oktav la#-5. oktav mi.mp3",
+    "enabled": true
+  }
+]

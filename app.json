@@ -1,0 +1,25 @@
+{
+  "expo": {
+    "name": "DuyDuy",
+    "slug": "duyduy",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "ios": { "supportsTablet": true, "bundleIdentifier": "com.duyum.app" },
+    "android": { "package": "com.duyum.app" },
+    "web": { "bundler": "metro", "name": "DuyDuy · Müzik kulağını geliştir" },
+    "plugins": [
+      [
+        "react-native-audio-api",
+        {
+          "iosMicrophonePermission": "DuyDuy, söylediğiniz notayı analiz etmek için mikrofonunuzu kullanır. Sesiniz kaydedilmez veya gönderilmez.",
+          "androidPermissions": [
+            "android.permission.RECORD_AUDIO",
+            "android.permission.MODIFY_AUDIO_SETTINGS"
+          ],
+          "iosBackgroundMode": false
+        }
+      ]
+    ]
+  }
+}

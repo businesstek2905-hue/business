@@ -12,7 +12,15 @@ jobs:
       - name: Download and verify original audio
         shell: python
         run: |
-          import concurrent.futures, hashlib, json, pathlib, urllib.request
+          import base64, concurrent.futures, hashlib, json, pathlib, urllib.request
+          for part in sorted(pathlib.Path('.github/import-parts').glob('*.json')):
+              for item in json.loads(part.read_text()):
+                  data = base64.b64decode(item['content'])
+                  if hashlib.sha256(data).hexdigest() != item['sha256']:
+                      raise ValueError('Asset checksum mismatch: ' + item['path'])
+                  path = pathlib.Path(item['path'])
+                  path.parent.mkdir(parents=True, exist_ok=True)
+                  path.write_bytes(data)
           manifest = json.loads(pathlib.Path('.github/audio-import.json').read_text())
           def fetch(item):
               path = pathlib.Path(item['path'])
@@ -30,6 +38,6 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add assets
-          git rm .github/audio-import.json .github/workflows/import-audio.yml
+          git rm -r .github/import-parts .github/audio-import.json .github/workflows/import-audio.yml
           git commit -m "Complete DuyDuy audio asset import"
           git push origin HEAD:ana
